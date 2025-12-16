@@ -10,7 +10,7 @@ void Car::start() {
     uniform_int_distribution<> dist(50, 150); 
 
     speed = dist(gen);
-    cout << "Car started at " << speed << " km/h." << endl;
+    cout << "car started at " << speed << " km/h." << endl;
 }
 void Car::changeSpeed(double value) {
     if (!isRunning) return;
@@ -18,5 +18,5 @@ void Car::changeSpeed(double value) {
     if (speed < 0) speed = 0;
 }
 string Car::getType() {
-    return "Car";
+    return "car";
 }
