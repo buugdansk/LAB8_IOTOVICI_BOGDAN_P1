@@ -10,7 +10,7 @@ void Plane::start() {
     uniform_int_distribution<> dist(200, 900); 
 
     speed = dist(gen);
-    cout << "Plane started at " << speed << " km/h." << endl;
+    cout << "plane started at " << speed << " km/h." << endl;
 }
 void Plane::changeSpeed(double value) {
     if (!isRunning) return;
@@ -18,5 +18,5 @@ void Plane::changeSpeed(double value) {
     if (speed < 0) speed = 0;
 }
 string Plane::getType() {
-    return "Plane";
+    return "plane";
 }

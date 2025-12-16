@@ -1,4 +1,3 @@
-// Main program file
 #include <iostream>
 #include <vector>
 #include "Vehicle.h"
@@ -41,4 +40,5 @@ int main() {
     } else {
         cout << "No vehicles are currently running." << endl;
     }
+    
 }
